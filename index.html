@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Atlas | Wireless Evolution from 1G to 7G</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="#home"><svg width="34" height="36" viewBox="0 0 34 36" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><path d="M3 15v6m7-12v18m7-24v30m7-23v16m7-11v6"/></svg>Signal Atlas</a>
+<div class="links"><a href="#timeline">Timeline</a><a href="#compare">Compare</a><a href="#sources">Sources</a></div>
+<a class="quizLink" href="#quiz">Take quiz <span>↗</span></a>
+</nav></header>
+<main id="home">
+<div class="hero">
+<canvas aria-hidden="true" id="sky"></canvas>
+<div class="wrap intro">
+<div class="label"><i></i> 1G TO 7G &nbsp; / &nbsp; A VISUAL HISTORY</div>
+<h1>Wireless<br><em>Evolution</em></h1>
+<p>From the first analogue calls to the imagined networks of tomorrow. Explore seven generations of mobile communication.</p>
+<a class="primary" href="#timeline">Explore timeline <span>↓</span></a>
+</div>
+<button id="motion" aria-label="Pause animation">Ⅱ</button>
+</div>
+<section class="wrap" id="timeline">
+<div class="row"><h2>Generation timeline</h2><div class="legend"><b></b> Established <b></b> Research <b></b> Speculative</div></div>
+<div id="track" aria-label="Choose a generation"></div>
+<article id="story" aria-live="polite"></article>
+</section>
+<section class="wrap" id="compare">
+<div class="label">SIDE BY SIDE</div><h2>Compare generations</h2>
+<div class="panel">
+<div class="pair"><select id="left" aria-label="First generation"></select><select id="right" aria-label="Second generation"></select></div>
+<div id="comparison" aria-live="polite"></div></div>
+<p class="note">Bands are examples and vary by country and operator. Rates refer to specific systems or evaluation targets. Coverage, network load and device capability affect actual speeds.</p>
+</section>
+<section class="wrap" id="quiz"><div class="label">KNOWLEDGE CHECK</div><h2>Test your signal</h2>
+<div id="game" class="panel" aria-live="polite"></div></section>
+<section class="wrap" id="sources">
+<h2>Sources &amp; further reading</h2>
+<a href="https://www.trai.gov.in/sites/default/files/2024-11/INCOIS_CP_PPDR.pdf#page=190">TRAI archive · Evolution of mobile telephony</a>
+<a href="https://www.etsi.org/deliver/etsi_en/301500_301599/301511/09.00.02_60/en_301511v090002p.pdf">ETSI · GSM 900 and 1800 radio bands</a>
+<a href="https://www.itu.int/rec/R-REC-M.1457/en">ITU-R M.1457 · IMT-2000 radio interfaces (3G)</a>
+<a href="https://www.itu.int/rec/R-REC-M.2012/en">ITU-R M.2012 · IMT-Advanced radio interfaces (4G)</a>
+<a href="https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/18.08.00_60/ts_138104v180800p.pdf">ETSI / 3GPP · 5G NR frequency bands</a>
+<a href="https://www.itu.int/pub/R-REP-M.2410-2017">ITU-R M.2410 · IMT-2020 performance requirements (5G)</a>
+<a href="https://www.itu.int/rec/R-REC-M.2160/en">ITU-R M.2160 · IMT-2030 framework (6G)</a>
+<p class="note">The 7G scenario is an original thought experiment. It has no agreed specification.</p>
+</section>
+</main>
+<footer class="wrap">Signal Atlas &nbsp; / &nbsp; Activity 01 <a href="#home">Back to top ↑</a></footer>
+</body></html>
